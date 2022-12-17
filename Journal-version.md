@@ -1,6 +1,6 @@
 Welcome to the deprecated Sequre wiki!
 
-It contains the instructions for reproducing the journal-submitted results. This version is built on top of the [Seq](https://seq-lang.org/) language.
+It contains the instructions for reproducing the journal-submitted results. This version is built on top of the [Seq](https://seq-lang.org/) language. The newest version uses [Codon](https://exaloop.io/).
 
 Sequre is an end-to-end, statically compiled and performance-engineered, Pythonic framework for building efficient secure multiparty computation (MPC) pipelines in bioinformatics.
 
