@@ -4,7 +4,7 @@ It contains the instructions for reproducing the journal-submitted results. This
 
 Sequre is an end-to-end, statically compiled and performance-engineered, Pythonic framework for building efficient secure multiparty computation (MPC) pipelines in bioinformatics.
 
-* [Quick start](#quick-start)
+* [Quick-start](#quick-start)
 * [Running the example](#running-the-example)
 * [Sequre's network config](#sequres-network-config)
 * [Running playground, tests, and benchmarks](#running-playground-tests-and-benchmarks)
@@ -13,7 +13,7 @@ Sequre is an end-to-end, statically compiled and performance-engineered, Pythoni
 ***
 
 
-## Quick start
+## Quick-start
 
 ### Install
 
