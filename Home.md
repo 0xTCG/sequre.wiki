@@ -2,16 +2,15 @@ Welcome to the Sequre wiki!
 
 Sequre is an end-to-end, statically compiled and performance-engineered, Pythonic framework for building efficient secure multiparty computation (MPC) pipelines in bioinformatics.
 
-* [Quick start](#quick-start)
+* [Quick-start](#quick-start)
 * [Running the example](#running-the-example)
 * [Sequre's network config](#sequres-network-config)
 * [Running playground, tests, and benchmarks](#running-playground-tests-and-benchmarks)
-* [Running via Docker](#via-docker)
 
 ***
 
 
-## Quick start
+## Quick-start
 
 ### Install
 
